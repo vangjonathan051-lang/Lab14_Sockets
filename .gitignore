@@ -1,0 +1,6 @@
+Server
+Client
+*.o
+transaction_log.txt
+accounts.txt
+*.pdf
