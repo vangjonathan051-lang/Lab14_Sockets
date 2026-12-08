@@ -39,8 +39,7 @@ int main (void)
 
   client_init();
 
-  printf("Enter account number: ");
-  bzero(line, MAX);
+  printf("Enter account number: ")
   if (fgets(line, MAX, stdin) == NULL || sscanf(line, "%d", &acct) != 1)
   {
     printf("invalid account number\n");
@@ -51,8 +50,6 @@ int main (void)
   while (strcmp(cmd,"exit")) // processing loop
   {
     printf("Enter command (withdraw <amount>, deposit <amount>, balance, exit): ");
-    bzero(line, MAX);
-    bzero(cmd, sizeof(cmd));
     amount = 0;
     if (fgets(line, MAX, stdin) == NULL) strcpy(line, "exit"); // end of input acts like exit
     if (sscanf(line, "%31s %lf", cmd, &amount) < 1) continue; // blank line, ask again
